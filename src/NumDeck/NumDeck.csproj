@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>NumDeck</RootNamespace>
+    <AssemblyName>NumDeck</AssemblyName>
+    <ApplicationIcon>Assets\NumDeck.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Product>Num Deck</Product>
+    <AssemblyTitle>Num Deck</AssemblyTitle>
+    <Description>Use your numpad as a stream deck.</Description>
+    <Company>Num Deck</Company>
+    <Copyright>Num Deck</Copyright>
+    <NeutralLanguage>en</NeutralLanguage>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <!-- WPF uses the manifest for PerMonitorV2 DPI. WinForms is only used for the tray icon. -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\NumDeck.Core\NumDeck.Core.csproj" />
+    <Resource Include="Assets\NumDeck.ico" />
+    <Resource Include="Assets\NumDeck-256.png" />
+  </ItemGroup>
+
+</Project>
